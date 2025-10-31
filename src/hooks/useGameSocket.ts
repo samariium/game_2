@@ -7,7 +7,7 @@ const makeEmptyBoard = (): GameState["board"] =>
 
 export function useGameSocket(username?: string) {
   const WS_URL = useMemo(() => {
-    const base = import.meta.env.VITE_BACKEND_URL || "http://localhost:9090";
+    const base = "http://localhost:9090";
     return base.replace(/^http/i, "ws") + "/ws";
   }, []);
 

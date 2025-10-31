@@ -35,7 +35,7 @@ export default function App() {
             <div className="card">
               <h3 style={{ marginTop: 0 }}>Connection</h3>
               <p className="small">
-                Backend: <code>{import.meta.env.VITE_BACKEND_URL ?? 'http://localhost:9090'}</code>
+                Backend: <code>{'http://localhost:9090'}</code>
               </p>
               <p className="small">
                 WS path expected: <code>/ws?username=...</code>
